@@ -91,7 +91,7 @@ Open Telegram, find your bot, send a message. Try something current ("what happe
 
 | Command | What it does |
 |---|---|
-| `/update` | Runs `ollama pull <model>` in the background to refresh weights. |
+| `/update` | Runs `ollama pull llama3.2` in a worker thread to refresh the weights, so the bot keeps answering other messages, then reports success or failure. |
 | *(any other message)* | Treated as a chat turn — search → context injection → LLM. |
 
 ## Privacy
